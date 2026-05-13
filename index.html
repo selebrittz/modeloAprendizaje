@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Modelo Toxicidad + Alerta Camión</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 24px;
+      }
+      .card {
+        border: 1px solid #ddd;
+        border-radius: 8px;
+        padding: 16px;
+        margin-bottom: 16px;
+      }
+      label {
+        display: block;
+        margin-top: 12px;
+      }
+      textarea {
+        width: 100%;
+        min-height: 100px;
+      }
+      button {
+        margin-top: 12px;
+        padding: 10px 18px;
+      }
+      .result {
+        white-space: pre-wrap;
+        margin-top: 12px;
+      }
+      img {
+        max-width: 100%;
+        border-radius: 8px;
+        margin-top: 12px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Modelo Toxicidad + Alerta Camión</h1>
+
+    <section class="card">
+      <h2>1) Detector de Toxicidad</h2>
+      <label for="text-input">Escribe un texto para analizar:</label>
+      <textarea id="text-input" placeholder="Introduce un mensaje...">
+Este es un ejemplo de prueba.</textarea
+      >
+      <button id="run-toxicity">Analizar Toxicidad</button>
+      <div id="toxicity-result" class="result">Resultado pendiente...</div>
+    </section>
+
+    <section class="card">
+      <h2>2) Alerta de Camión</h2>
+      <p>Selecciona una imagen y analiza si el modelo detecta un camión.</p>
+      <input id="image-input" type="file" accept="image/*" />
+      <div id="image-preview"></div>
+      <button id="run-truck-alert">Ejecutar alerta de camión</button>
+      <div id="truck-result" class="result">Resultado pendiente...</div>
+    </section>
+
+    <script type="module" src="main.js"></script>
+  </body>
+</html>
